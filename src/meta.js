@@ -1,6 +1,9 @@
 // What the menu, the rules page and the cards of RUNO Cricket Cards say and look like
 const NAME = { W: 'OUT', X: 'WD', B: '+2', F: 'FREE' }, SUB = { W: 'উইকেট', X: 'ওয়াইড', B: 'বাউন্সার', F: 'ফ্রি হিট', 0: 'ডট বল', 4: 'চার', 6: 'ছক্কা' };
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'unocricket', motif: 'confetti', start: 'টস করো', line: 'ফ্লাডলাইটের নিচে ভরা গ্যালারি', vars: { hot: '#ffcf24', ink: '#201600', r: '4px', skew: '-8deg', track: '-.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#bcd6ff', glow: [0.35, 0.6, 1], core: [0.9, 0.97, 1] },
   key: 'unocricket', tag: 'CRICKET', top: 'CARD MATCH', piece: 'কার্ড',
   trick: [.17, .62], // played cards rest on the scoreboard, near the middle
   colors: { r: ['#e5233a', '#9e0f22'], g: ['#21a447', '#127230'], y: ['#f6c915', '#c99700'], b: ['#1f78e0', '#0f4c9c'] },
